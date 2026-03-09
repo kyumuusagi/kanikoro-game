@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カニになりたいクリームコロッケちゃんの冒険</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@300;500&display=swap');
+    </style>
+</head>
+
+<body>
+    <button id="sound-toggle"
+        style="position: fixed; top: 20px; right: 20px; padding: 10px; border-radius: 50%; width: 50px; height: 50px; font-size: 24px; line-height: 1; z-index: 1000; background: white; border: 2px solid #FF8A65; cursor: pointer;">🔊</button>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui-layer">
+            <div id="score-board">カニ度: <span id="score">0</span>%</div>
+            <div id="start-screen" class="screen">
+                <img src="title-logo.png" alt="カニになりたいクリームコロッケちゃん"
+                    style="width: 80%; max-width: 400px; height: auto; max-height: 40%; object-fit: contain; margin-bottom: 5px;">
+                <button id="start-btn" style="margin-top: 5px; font-size: 24px; padding: 15px 50px;">スタート！</button>
+                <p class="instruction">ナイフとフォークをよけて、カニさんをあつめよう！</p>
+                <p id="high-score-start" style="font-size: 18px; color: #E64A19; font-weight: bold; margin-top: 10px;">
+                    ベストカニ度: <span id="best-score">0</span>%</p>
+                <button id="share-btn-start" class="share-btn">𝕏 でシェア</button>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h2>揚げられちゃった...</h2>
+                <p>スコア: <span id="final-score">0</span>%</p>
+                <p id="new-record-msg" style="color: #FF5722; font-weight: bold; display: none; margin: 10px 0;">🎉
+                    新記録更新！ 🎉</p>
+                <p style="font-size: 18px; color: #8D6E63;">ベストカニ度: <span id="game-over-best-score">0</span>%</p>
+                <div style="display: flex; justify-content: center; gap: 10px; margin-top: 15px;">
+                    <button id="restart-btn">もう一度</button>
+                    <button id="share-btn-over" class="share-btn">𝕏 でシェア</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>
